@@ -11,7 +11,7 @@ It is ISC licensed.
 
 ''' We have a public BETA for the Windows port of xombrero! More information [https://opensource.conformal.com/wiki/xombrero_windows on this page]
 
-[[File:xombrero_screenshot.png|right|400px|xombrero in it's full glory]]
+[[https://opensource.conformal.com/wiki/images/thumb/0/09/xombrero_screenshot.png/400px-xombrero_screenshot.png|400px|link="https://opensource.conformal.com/wiki/images/0/09/xombrero_screenshot.png"|alt="xombrero in its full glory!"]]
 == Browse Securely ==
 
 Web browsing exposes you and your computer to numerous threats. Two of the largest threats are the privacy threat of web tracking and the security threat of malicious scripts. xombrero is designed to give you explicit control over the features exploited by those threats.
