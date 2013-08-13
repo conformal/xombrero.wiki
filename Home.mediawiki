@@ -515,6 +515,38 @@ http_proxy = http://127.0.0.1:8123/
 
 Note that Tor has some side effects due to traffic being redirected all over the world.  For example one might end up with a different language on a website because traffic came in on an IP address from another country.  Some sites do not work at all with Tor.  There is a bit of a slowdown to be expected when surfing using Tor.  That said, if one cherishes their privacy this is an invaluable tool that comes with a bit of sacrifice.
 
+== OSX ==
+
+Currently xombrero can only be built on OSX for X11 although a native port is in progress.
+
+Other than dependencies, the build goes very much the same way as it does on Linux.
+
+OSX 10.7 comes with X11 installed by default.  On 10.8 and later, you will need to manually install OSX.  It is available at:
+
+[http://xquartz.macosforge.org/landing/]
+
+For the remaining dependencies, you should probably use a package manager such as MacPorts or Homebrew.  MacPorts has been tested more extensively, but we have reports of Homebrew working as well.
+
+With macports, install the required dependancies:
+
+     sudo port install libsoup webkit-gtk3
+
+Checkout the xombrero code from git:
+
+     git clone https://github.com/conformal/xombrero.git
+
+Change to the proper directory:
+
+     cd xombrero/osx
+
+Build:
+
+     make
+
+And install:
+
+     sudo make install
+
 == xombrero resources ==
 
 * [http://opensource.conformal.com/fluxbb/viewforum.php?id=8 Forum]
