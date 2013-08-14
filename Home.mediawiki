@@ -529,7 +529,9 @@ For the remaining dependencies, you should probably use a package manager such a
 
 With macports, install the required dependancies:
 
-     sudo port install libsoup webkit-gtk xorg-libX11
+     sudo port install libsoup webkit-gtk3 xorg-libX11
+
+It is possible to build against webkit-gtk (the GTK2 version of webkit), but that is not recommended.
 
 Checkout the xombrero code from git:
 
